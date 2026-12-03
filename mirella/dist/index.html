@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#201e25">
+  <title>Radio Mirella · Il camerino</title>
+  <link rel="icon" href="assets/mirella.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="avatar.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="topbar">
+      <a class="brand" href="#camerino" aria-label="Radio Mirella, camerino"><span class="brandmark" data-icon="scissors"></span><span>RADIO MIRELLA</span></a>
+      <div class="header-tools"><span class="online"><i></i><span>1 online</span></span><button type="button" class="help" id="help" aria-label="Informazioni su Radio Mirella" aria-expanded="false">?</button><button class="edit-look" id="edit-look"><span data-icon="hanger"></span>Camerino</button></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="dressing container" id="dressing" aria-labelledby="dressing-title">
+      <div class="intro">
+        <div><div class="eyebrow"><span class="pixel-dot"></span> IL CAMERINO</div>
+          <h1 id="dressing-title">Il tuo avatar<span>.</span></h1>
+          <p>Scegli il tuo look e prendi posto in salone.</p>
+        </div>
+        <div class="steps" aria-label="Passaggio 1 di 2"><strong>01</strong><span></span><b>02</b></div>
+      </div>
+      <div class="workspace">
+        <div class="stage">
+          <div class="stage-cap"><span data-icon="scan"></span> ANTEPRIMA</div>
+          <span class="stage-cross c1" aria-hidden="true">+</span><span class="stage-cross c2" aria-hidden="true">+</span>
+          <div class="sticker" aria-hidden="true"><span>mirella</span><i>✦</i></div>
+          <canvas id="stage-art" aria-hidden="true"></canvas>
+          <div class="model"><canvas id="avatar" width="180" height="208" aria-label="Anteprima tridimensionale del tuo avatar"></canvas></div>
+          <div class="turntable"><button id="rotate-left" aria-label="Ruota a sinistra"><span data-icon="turn-left"></span></button><span>RUOTA</span><button id="rotate-right" aria-label="Ruota a destra"><span data-icon="turn-right"></span></button></div>
+        </div>
+        <section class="wardrobe panel" aria-labelledby="wardrobe-title">
+          <div class="panel-head"><h2 id="wardrobe-title">Guardaroba</h2><button class="randomize" id="randomize"><span data-icon="dice"></span>Casuale</button></div>
+          <label class="nick-label" for="nickname">Nome utente<input id="nickname" maxlength="20" placeholder="Ospite" autocomplete="nickname"></label><div id="options"></div>
+          <button class="enter" id="enter"><span data-icon="chair"></span>Entra nel salone</button>
+        </section>
+      </div>
+    </section>
+    <section class="salon container" id="salon" hidden aria-labelledby="salon-title">
+      <h1 class="sr" id="salon-title">Il salone</h1>
+      <div class="salon-layout">
+        <div class="room-scroll"><div class="room" id="room"><img id="salon-image" src="assets/salone.webp" width="1440" height="890" alt="Salone isometrico con otto poltrone, due caschi per la permanente e una parrucchiera con il phon." loading="lazy"><div class="seat-targets" id="seats"></div>
+          <canvas width="180" height="208" id="seated" aria-label="Il tuo avatar seduto"></canvas>
+          <span id="nametag"></span><div id="chair-front"></div>
+          <div class="receiver" role="img" aria-label="Anteprima del player Radio Mirella, in attesa dello stream">
+            <div class="receiver-lcd"><span class="receiver-label">RADIO MIRELLA</span><div class="meter" aria-hidden="true"></div></div>
+            <div class="receiver-panel"><span data-icon="speaker"></span><div class="receiver-track"></div><span class="receiver-state">STANDBY</span></div>
+          </div>
+        </div></div>
+        <section class="chat panel"><div id="messages" role="log" aria-label="Messaggi" aria-live="polite"><p><b>vecchioporco99: </b>buonaserata buona sera</p><p><b>hubbo8484: </b>ma qui non si capisce niente</p><p><b>noyoyo666: </b>vabbè è una bozza</p></div><form id="chat-form"><input id="chat-input" aria-label="Messaggio" maxlength="300" autocomplete="off"><button type="submit" aria-label="Invia messaggio"><span data-icon="send"></span></button></form>
+        </section>
+      </div>
+    </section>
+    <section id="info" class="info container" hidden aria-labelledby="info-title">
+      <div class="eyebrow"><span class="pixel-dot"></span> INFORMAZIONI</div>
+      <h1 id="info-title">Radio Mirella<span>.</span></h1>
+      <p class="info-copy">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      <nav class="info-links" id="info-links" aria-label="Sezioni di Radio Mirella"></nav>
+      <div class="info-detail" id="info-detail" hidden><h2></h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p></div>
+    </section>
+  </main>
+  <footer class="footer container"><span class="footer-word"><i data-icon="levels"></i> SALONE MIRELLA</span><span class="footer-context" id="footer-context">CAMERINO <b>/</b> SALONE</span></footer>
+  <div class="sr" id="announcement" role="status" aria-live="polite"></div>
+</body></html>
+
+
